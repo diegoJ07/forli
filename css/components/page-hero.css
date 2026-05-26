@@ -1,0 +1,16 @@
+.page-hero {
+  background: var(--c-800);
+  padding: 44px 0;
+}
+
+.page-hero h1 {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.page-hero p {
+  color: var(--c-300);
+  font-size: .875rem;
+  margin-top: 6px;
+}

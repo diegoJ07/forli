@@ -1,0 +1,177 @@
+#site-footer {
+  background: var(--c-900);
+  border-radius: 22px 22px 0 0;
+  margin-top: 2px;
+}
+
+.footer-body {
+  padding: 60px 0 28px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  gap: 36px;
+  margin-bottom: 22px;
+}
+
+.footer-logo-wrap {
+  display: inline-flex;
+  background: #fff;
+  border-radius: var(--r-sm);
+  padding: 4px 12px;
+  margin-bottom: 16px;
+}
+
+.footer-logo-txt {
+  font-family: var(--font-c);
+  font-weight: 900;
+  font-size: 1.4rem;
+  letter-spacing: .18em;
+  color: var(--c-700);
+  display: block;
+  height: 22px;
+  width: auto;
+  object-fit: contain;
+}
+
+.footer-tagline {
+  color: var(--c-300);
+  font-size: .78rem;
+  line-height: 1.7;
+}
+
+.footer-col-title {
+  color: #fff;
+  font-size: .7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  margin-bottom: 16px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.footer-links a {
+  color: var(--c-400);
+  font-size: .8rem;
+  transition: color .2s;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--c-800);
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-copy {
+  color: var(--c-500);
+  font-size: .78rem;
+}
+
+.footer-legal {
+  display: flex;
+  gap: 22px;
+}
+
+.footer-legal a {
+  color: var(--c-500);
+  font-size: .78rem;
+  transition: color .2s;
+}
+
+.footer-legal a:hover {
+  color: var(--c-300);
+}
+
+/* ── Responsive ── */
+@media (max-width: 1100px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 840px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Social row ──────────────────────────────────────────── */
+.footer-social-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 0 18px;
+  border-top: 1px solid var(--c-800);
+  border-bottom: 1px solid var(--c-800);
+  margin-bottom: 22px;
+}
+
+.footer-social-label {
+  font-size: .67rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--c-600);
+  flex-shrink: 0;
+}
+
+.footer-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ft-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-500);
+  text-decoration: none;
+  line-height: 1;
+  transition: color .2s ease, transform .18s ease;
+}
+
+.ft-social-link:hover {
+  color: var(--c-300);
+  transform: translateY(-1px);
+}
+
+/* ── Social row responsive ───────────────────────────────── */
+@media (max-width: 840px) {
+  .footer-social-row {
+    justify-content: center;
+    gap: 14px;
+  }
+  .footer-social-label { display: none; }
+  .footer-social-icons { gap: 18px; }
+}
+
+@media (max-width: 520px) {
+  .footer-social-icons { gap: 20px; }
+}

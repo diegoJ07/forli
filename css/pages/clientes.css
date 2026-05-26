@@ -1,0 +1,115 @@
+/* ── Client Section ── */
+.client-section {
+  padding: 56px 0 80px;
+}
+
+.client-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.client-section-title {
+  margin-bottom: 14px;
+}
+
+.client-intro {
+  color: #475569;
+  font-size: .9rem;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+/* ── Benefits List ── */
+.client-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  list-style: none;
+}
+
+.client-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: .875rem;
+  color: #334155;
+  line-height: 1.55;
+}
+
+.check-ico {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  margin-top: 1px;
+}
+
+/* ── Login Card ── */
+.login-card {
+  background: #fff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--r-2xl);
+  padding: 36px;
+  box-shadow: var(--sh-lg);
+}
+
+.login-hdr {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.login-ico {
+  width: 46px;
+  height: 46px;
+}
+
+.login-portal-title {
+  color: var(--c-800);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.login-portal-sub {
+  color: #94a3b8;
+  font-size: .75rem;
+  margin-top: 2px;
+}
+
+.login-card .field-group {
+  margin-bottom: 14px;
+}
+
+.login-card .field-group-lg {
+  margin-bottom: 22px;
+}
+
+.login-card .btn-solid {
+  margin-bottom: 10px;
+}
+
+.login-footer-note {
+  text-align: center;
+  color: #94a3b8;
+  font-size: .75rem;
+  margin-top: 14px;
+}
+
+.login-footer-link {
+  color: var(--c-600);
+  font-weight: 600;
+}
+
+.login-footer-link:hover {
+  color: var(--c-800);
+}
+
+/* ── Responsive ── */
+@media (max-width: 840px) {
+  .client-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}

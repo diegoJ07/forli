@@ -1,0 +1,146 @@
+/* ── Contact Content ── */
+.contact-content {
+  padding: 56px 0 80px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 52px;
+  align-items: start;
+}
+
+/* ── Form Side ── */
+.contact-form-wrap h2 {
+  color: var(--c-800);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.contact-success {
+  display: none;
+  background: #dcfce7;
+  border: 1.5px solid #bbf7d0;
+  border-radius: var(--r-lg);
+  padding: 22px 24px;
+  margin-bottom: 22px;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.contact-success.show {
+  display: flex;
+}
+
+.contact-success p {
+  color: #15803d;
+  font-size: .9rem;
+  font-weight: 600;
+}
+
+/* ── Info Side ── */
+.contact-right {
+  position: sticky;
+  top: calc(var(--header-h) + 24px);
+}
+
+.contact-right h2 {
+  color: var(--c-800);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ── Map ── */
+.map-wrap {
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  border: 1.5px solid #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.map-wrap iframe {
+  display: block;
+  width: 100%;
+  height: 220px;
+  border: none;
+  filter: saturate(.85);
+}
+
+/* ── Contact Info Stack ── */
+.contact-info-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ci-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--r-md);
+  padding: 14px 16px;
+  transition: border-color .2s, background .2s;
+}
+
+.ci-card:hover {
+  border-color: var(--c-200);
+  background: var(--c-50);
+}
+
+.ci-icon {
+  width: 38px;
+  height: 38px;
+}
+
+.ci-lbl {
+  font-size: .69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  color: #94a3b8;
+  margin-bottom: 3px;
+}
+
+.ci-val {
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--c-800);
+  line-height: 1.4;
+}
+
+/* ── Hours Card ── */
+.hours-card {
+  background: var(--c-50);
+  border: 1.5px solid var(--c-100);
+  border-radius: var(--r-md);
+  padding: 16px 18px;
+}
+
+.hours-card h3 {
+  color: var(--c-700);
+  font-size: .8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  margin-bottom: 10px;
+}
+
+.hours-card p {
+  color: #475569;
+  font-size: .82rem;
+  line-height: 1.7;
+}
+
+/* ── Responsive ── */
+@media (max-width: 840px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-right {
+    position: static;
+  }
+}

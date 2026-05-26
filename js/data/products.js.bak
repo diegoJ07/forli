@@ -1,0 +1,240 @@
+var PRODUCTS = [
+
+  /* ── Gabinetes Metálicos ─────────────────────────── */
+  {
+    div:  'metalicos',
+    code: 'GM-4040-IP44',
+    name: 'Gabinete Metálico 400×400×200',
+    desc: 'Gabinete de acero CRCA con tratamiento anticorrosivo y acabado RAL 7035. Riel DIN incluido.',
+    full: 'Gabinete metálico fabricado en acero laminado en frío (CRCA) de 1.5mm de espesor. Tratamiento superficial con desengrase, fosfatizado y pintura en polvo poliéster RAL 7035. Incluye placa de montaje desmontable, riel DIN 35mm, prensaestopas y techo desmontable. Certificado bajo norma IEC 60529.',
+    specs: [
+      { k: 'Dimensiones',  v: '400×400×200 mm' },
+      { k: 'Material',     v: 'Acero CRCA 1.5mm' },
+      { k: 'Protección',   v: 'IP44' },
+      { k: 'Color',        v: 'RAL 7035' },
+      { k: 'Temperatura',  v: '-25°C / +55°C' },
+      { k: 'Peso',         v: '5.2 kg' }
+    ],
+    sc: 'green',
+    sl: 'Stock disponible'
+  },
+
+  {
+    div:  'metalicos',
+    code: 'GM-6060-IP44',
+    name: 'Gabinete Metálico 600×600×250',
+    desc: 'Versión ampliada para tableros de mayor capacidad. Doble riel DIN y placa de montaje.',
+    full: 'Gabinete de mayores dimensiones para instalaciones industriales de alta densidad de componentes. Fabricado en acero CRCA 1.5mm con pintura electroestática RAL 7035. Doble riel DIN, placa de montaje desmontable y ventilación lateral opcional. Incluye prensaestopas y barra de tierra.',
+    specs: [
+      { k: 'Dimensiones',  v: '600×600×250 mm' },
+      { k: 'Material',     v: 'Acero CRCA 1.5mm' },
+      { k: 'Protección',   v: 'IP44' },
+      { k: 'Color',        v: 'RAL 7035' },
+      { k: 'Temperatura',  v: '-25°C / +55°C' },
+      { k: 'Peso',         v: '8.7 kg' }
+    ],
+    sc: 'green',
+    sl: 'Stock disponible'
+  },
+
+  {
+    div:  'metalicos',
+    code: 'GM-4060-IP55',
+    name: 'Gabinete Metálico 400×600×200 IP55',
+    desc: 'Protección IP55 con junta de goma perimetral. Ideal para ambientes con polvo y humedad.',
+    full: 'Gabinete metálico con protección IP55 mediante junta de neoprene perimetral. Fabricado en acero CRCA 1.5mm. Tornillería en acero inoxidable. Certificado según IEC 60529 para uso en ambientes industriales con presencia de polvo y humedad moderada.',
+    specs: [
+      { k: 'Dimensiones',  v: '400×600×200 mm' },
+      { k: 'Material',     v: 'Acero CRCA 1.5mm' },
+      { k: 'Protección',   v: 'IP55' },
+      { k: 'Color',        v: 'RAL 7035' },
+      { k: 'Temperatura',  v: '-25°C / +55°C' },
+      { k: 'Peso',         v: '7.1 kg' }
+    ],
+    sc: 'yellow',
+    sl: 'Consultar stock'
+  },
+
+  {
+    div:  'metalicos',
+    code: 'GM-3030-IP66',
+    name: 'Gabinete Metálico 300×300×150 IP66',
+    desc: 'Máxima protección IP66. Para exteriores y ambientes de lavado a presión directa.',
+    full: 'Gabinete de uso exterior con protección IP66 certificada. Fabricado en acero CRCA 2mm con tratamiento especial anticorrosión de alta resistencia. Junta de silicona perimetral. Apto para lavado a presión directa. Tornillería exterior en acero inoxidable A2.',
+    specs: [
+      { k: 'Dimensiones',  v: '300×300×150 mm' },
+      { k: 'Material',     v: 'Acero CRCA 2mm' },
+      { k: 'Protección',   v: 'IP66' },
+      { k: 'Color',        v: 'RAL 7035' },
+      { k: 'Temperatura',  v: '-40°C / +60°C' },
+      { k: 'Peso',         v: '4.8 kg' }
+    ],
+    sc: 'yellow',
+    sl: 'Consultar stock'
+  },
+
+  {
+    div:  'metalicos',
+    code: 'GM-8080-IP54',
+    name: 'Gabinete Metálico 800×800×300 IP54',
+    desc: 'Gabinete de gran porte para tableros de potencia. Bisagras de piano y cierre de tres puntos.',
+    full: 'Gabinete de gran formato para tableros eléctricos de media y baja tensión. Fabricado en chapa de acero CRCA 2mm. Puerta con bisagra de piano y cierre de tres puntos. Placa de montaje de 4mm de espesor. Incluye barras de puesta a tierra y canaletas portacables.',
+    specs: [
+      { k: 'Dimensiones',  v: '800×800×300 mm' },
+      { k: 'Material',     v: 'Acero CRCA 2mm' },
+      { k: 'Protección',   v: 'IP54' },
+      { k: 'Color',        v: 'RAL 7035' },
+      { k: 'Temperatura',  v: '-25°C / +55°C' },
+      { k: 'Peso',         v: '22.4 kg' }
+    ],
+    sc: 'red',
+    sl: 'Sin stock'
+  },
+
+  /* ── Gabinetes Plásticos ─────────────────────────── */
+  {
+    div:  'plasticos',
+    code: 'GP-3023-IP65',
+    name: 'Gabinete Plástico 300×230×120 IP65',
+    desc: 'Policarbonato transparente con certificación IP65 e IK08. Resistente a rayos UV.',
+    full: 'Gabinete fabricado en policarbonato reforzado (PC) con protección UV. Protección IP65 certificada. Incluye placa de montaje en poliestireno y tornillería de nylon. Resistente a ácidos diluidos y solventes comunes. Transparente para inspección visual sin apertura.',
+    specs: [
+      { k: 'Dimensiones',  v: '300×230×120 mm' },
+      { k: 'Material',     v: 'Policarbonato PC' },
+      { k: 'Protección',   v: 'IP65 / IK08' },
+      { k: 'Color',        v: 'Transparente/Gris' },
+      { k: 'Temperatura',  v: '-25°C / +60°C' },
+      { k: 'Peso',         v: '1.4 kg' }
+    ],
+    sc: 'green',
+    sl: 'Stock disponible'
+  },
+
+  {
+    div:  'plasticos',
+    code: 'GP-4030-IP65',
+    name: 'Gabinete Plástico 400×300×150 IP65',
+    desc: 'Versión mediana en ABS con protección IP65. Doble acceso lateral para prensaestopas.',
+    full: 'Gabinete de ABS gris (RAL 7035) con protección IP65. Incluye dos acometidas laterales premecanizadas para prensaestopas M20. Placa de montaje desmontable en chapa galvanizada. Bisagras de nylon reforzado. Cierre con tornillo 1/4 de vuelta.',
+    specs: [
+      { k: 'Dimensiones',  v: '400×300×150 mm' },
+      { k: 'Material',     v: 'ABS' },
+      { k: 'Protección',   v: 'IP65' },
+      { k: 'Color',        v: 'RAL 7035' },
+      { k: 'Temperatura',  v: '-25°C / +55°C' },
+      { k: 'Peso',         v: '1.9 kg' }
+    ],
+    sc: 'green',
+    sl: 'Stock disponible'
+  },
+
+  {
+    div:  'plasticos',
+    code: 'GP-3023-IP67',
+    name: 'Gabinete Plástico 300×230×130 IP67',
+    desc: 'Versión sumergible IP67. Para instalaciones en intemperie y zonas con inundación.',
+    full: 'Gabinete en policarbonato con certificación IP67 (inmersión hasta 1m por 30 minutos). Junta de silicona de doble labio. Tornillería en acero inoxidable A4. Ideal para instalaciones en zonas costeras, plantas de tratamiento de agua y aplicaciones marinas.',
+    specs: [
+      { k: 'Dimensiones',  v: '300×230×130 mm' },
+      { k: 'Material',     v: 'Policarbonato PC' },
+      { k: 'Protección',   v: 'IP67' },
+      { k: 'Color',        v: 'RAL 7035' },
+      { k: 'Temperatura',  v: '-40°C / +60°C' },
+      { k: 'Peso',         v: '1.6 kg' }
+    ],
+    sc: 'yellow',
+    sl: 'Consultar stock'
+  },
+
+  {
+    div:  'plasticos',
+    code: 'GP-2015-IP67',
+    name: 'Gabinete Plástico 200×150×90 IP67',
+    desc: 'Gabinete compacto para instrumentación de campo. Policarbonato IK10.',
+    full: 'Gabinete compacto diseñado para instrumentación de campo y sensores industriales. Policarbonato de alta resistencia al impacto con IK10. Certificación IP67. Incluye 4 entradas de prensaestopas M16. Soporte para montaje en poste disponible como accesorio.',
+    specs: [
+      { k: 'Dimensiones',  v: '200×150×90 mm' },
+      { k: 'Material',     v: 'Policarbonato PC' },
+      { k: 'Protección',   v: 'IP67 / IK10' },
+      { k: 'Color',        v: 'Gris' },
+      { k: 'Temperatura',  v: '-40°C / +60°C' },
+      { k: 'Peso',         v: '0.7 kg' }
+    ],
+    sc: 'green',
+    sl: 'Stock disponible'
+  },
+
+  /* ── Racks y Armarios ────────────────────────────── */
+  {
+    div:  'racks',
+    code: 'RK-06U-WALL',
+    name: 'Rack Mural 6U 600mm',
+    desc: 'Rack de pared estándar 19" 6U. Profundidad 600mm con puerta de vidrio templado.',
+    full: 'Rack mural para instalación en pared, compatible con equipos estándar 19" EIA-310. 6 unidades de rack. Profundidad útil 600mm. Puerta frontal de vidrio templado con cerradura. Ventilación natural con rejillas laterales. Capacidad máxima 60 kg.',
+    specs: [
+      { k: 'Unidades',     v: '6U' },
+      { k: 'Estándar',     v: '19" EIA-310' },
+      { k: 'Profundidad',  v: '600 mm' },
+      { k: 'Carga máx.',   v: '60 kg' },
+      { k: 'Material',     v: 'Acero 1.2mm' },
+      { k: 'Color',        v: 'RAL 9005' }
+    ],
+    sc: 'green',
+    sl: 'Stock disponible'
+  },
+
+  {
+    div:  'racks',
+    code: 'RK-12U-600',
+    name: 'Rack de Piso 12U 600mm',
+    desc: 'Rack de piso cerrado 12U con ruedas y niveladores. Puerta ciega y lateral desmontable.',
+    full: 'Rack de piso para telecomunicaciones y networking. 12U de capacidad con profundidad útil de 600mm. Incluye 2 ruedas con freno y 4 niveladores. Puerta frontal ciega con llave y lado desmontable. Bandeja fija incluida. Compatible con todos los accesorios de la línea RK.',
+    specs: [
+      { k: 'Unidades',     v: '12U' },
+      { k: 'Estándar',     v: '19" EIA-310' },
+      { k: 'Profundidad',  v: '600 mm' },
+      { k: 'Carga máx.',   v: '120 kg' },
+      { k: 'Material',     v: 'Acero 1.5mm' },
+      { k: 'Color',        v: 'RAL 9005' }
+    ],
+    sc: 'yellow',
+    sl: 'Consultar stock'
+  },
+
+  {
+    div:  'racks',
+    code: 'RK-22U-800',
+    name: 'Rack de Piso 22U 800mm',
+    desc: 'Rack 22U de alta capacidad para data center. Profundidad 800mm, doble peineta.',
+    full: 'Rack de piso para entornos de data center y salas de servidores. 22 unidades de rack con profundidad útil de 800mm. Doble peineta vertical para gestión de cables. Puerta frontal micro-perforada y puerta trasera ciega. Sistema de rieles cuadrados. Carga máxima 800 kg.',
+    specs: [
+      { k: 'Unidades',     v: '22U' },
+      { k: 'Estándar',     v: '19" EIA-310' },
+      { k: 'Profundidad',  v: '800 mm' },
+      { k: 'Carga máx.',   v: '800 kg' },
+      { k: 'Material',     v: 'Acero 2mm' },
+      { k: 'Color',        v: 'RAL 9005' }
+    ],
+    sc: 'yellow',
+    sl: 'Consultar stock'
+  },
+
+  {
+    div:  'racks',
+    code: 'RK-42U-800',
+    name: 'Rack de Piso 42U 800mm',
+    desc: 'Rack completo 42U para instalaciones de alta densidad. Certificado TIA-942.',
+    full: 'Rack de piso de alta densidad para data center. 42 unidades de rack con profundidad útil de 800mm. Fabricado en acero 2mm. Incluye 4 ruedas con freno, niveladores ajustables y gestión de cables lateral. Puerta frontal micro-perforada 80%, puerta trasera split. Certificado TIA-942.',
+    specs: [
+      { k: 'Unidades',     v: '42U' },
+      { k: 'Estándar',     v: '19" EIA-310' },
+      { k: 'Profundidad',  v: '800 mm' },
+      { k: 'Carga máx.',   v: '1200 kg' },
+      { k: 'Material',     v: 'Acero 2mm' },
+      { k: 'Color',        v: 'RAL 9005' }
+    ],
+    sc: 'red',
+    sl: 'Sin stock'
+  }
+
+];

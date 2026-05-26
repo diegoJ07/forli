@@ -1,0 +1,20 @@
+.why-ico,
+.ci-icon,
+.dl-cat-ico,
+.login-ico,
+.check-ico {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--c-700);
+  border-radius: var(--r-md);
+  flex-shrink: 0;
+}
+
+.acc-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--c-50);
+  border-radius: var(--r-md);
+}

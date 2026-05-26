@@ -1,0 +1,19 @@
+.div-card,
+.prod-card {
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  transition: box-shadow .22s, transform .22s, border-color .22s;
+}
+
+.div-card:hover,
+.prod-card:hover {
+  box-shadow: var(--sh-lg);
+  transform: translateY(-4px);
+  border-color: var(--c-300);
+}
+
+.prod-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--c-200);
+}
